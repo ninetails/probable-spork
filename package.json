@@ -1,0 +1,17 @@
+{
+  "name": "probable-spork",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@lit-labs/ssr": "^4.1.0",
+    "hono": "^4.12.27",
+    "lit": "^3.3.3"
+  }
+}
